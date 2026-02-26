@@ -1,0 +1,46 @@
+[
+  {
+    "id": "sess_1772064976815_ingwhi",
+    "userId": "1772064973415",
+    "title": "你好，请用一句话介绍自己",
+    "messages": [
+      {
+        "id": "msg_1772064980371_fq3kpu",
+        "role": "user",
+        "content": "你好，请用一句话介绍自己",
+        "createdAt": "2026-02-26T00:16:20.371Z"
+      },
+      {
+        "id": "msg_1772064993011_l5yi9w",
+        "role": "assistant",
+        "content": "你好！我是运行在 OpenClaw 上的 AI 助手，可以帮你完成各种任务——比如查资料、管理文件、操作浏览器、控制节点设备等等。有什么需要帮忙的吗？",
+        "createdAt": "2026-02-26T00:16:33.011Z"
+      }
+    ],
+    "model": "openclaw",
+    "createdAt": "2026-02-26T00:16:16.815Z",
+    "updatedAt": "2026-02-26T00:16:33.011Z"
+  },
+  {
+    "id": "sess_1772065950106_h6pizq",
+    "userId": "1772065946140",
+    "title": "你好，请用一句话介绍自己",
+    "messages": [
+      {
+        "id": "msg_1772065954843_ucriwu",
+        "role": "user",
+        "content": "你好，请用一句话介绍自己",
+        "createdAt": "2026-02-26T00:32:34.843Z"
+      },
+      {
+        "id": "msg_1772065958249_wqy3yd",
+        "role": "assistant",
+        "content": "你好！我是你的AI助手，刚来到这个Workspace。看起来我们还没正式认识——你想叫我什么呢？",
+        "createdAt": "2026-02-26T00:32:38.249Z"
+      }
+    ],
+    "model": "openclaw",
+    "createdAt": "2026-02-26T00:32:30.106Z",
+    "updatedAt": "2026-02-26T00:32:38.249Z"
+  }
+]

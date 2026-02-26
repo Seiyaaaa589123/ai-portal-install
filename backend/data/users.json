@@ -1,0 +1,20 @@
+[
+  {
+    "id": "1772023028142",
+    "username": "max@sparkols.com",
+    "passwordHash": "$2a$10$VBqifBF.LVtryRgu.iVeL./Gps8mJRZewMxvICVLCchAkjAmcEc4C",
+    "role": "user"
+  },
+  {
+    "id": "1772064973415",
+    "username": "test",
+    "passwordHash": "$2a$10$zJFNgGt.WxFUOpaAz0/aje3Ah4d5O05cgB2Sy67Ldqu0I/SONNz7K",
+    "role": "user"
+  },
+  {
+    "id": "1772065946140",
+    "username": "testuser",
+    "passwordHash": "$2a$10$4pex7Q2S9UL037FAGjfj/.sFYDUVaxRw780ihAn8T/6JSEhIFoAW.",
+    "role": "user"
+  }
+]

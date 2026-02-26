@@ -1,0 +1,10 @@
+{
+  "1772023028142": {
+    "dingtalk": "placeholder-id",
+    "lark": "placeholder-id"
+  },
+  "1772065946140": {
+    "dingtalk": "https://oapi.dingtalk.com/robot/send?access_token=test",
+    "lark": null
+  }
+}
